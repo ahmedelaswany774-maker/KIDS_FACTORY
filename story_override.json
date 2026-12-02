@@ -1,126 +1,124 @@
 {
- "title": "لولو وبيبو وفوفو: نحب الحيوانات ونتعاون",
- "description": "#قصص_أطفال #لولو_وبيبو #حكايات_جدو #قصص_للأطفال\n\nقصة قصيرة للأطفال مع لولو وبيبو: كيف تعاون الأصدقاء ليساعدوا الضفدع فوفو، ولماذا نحب الحيوانات ونرفق بها.",
- "tags": [
-  "قصص أطفال",
-  "التعاون",
-  "حب الحيوانات",
-  "لولو وبيبو",
-  "فوفو",
-  "حكايات جدو"
- ],
- "hook_title": "لولو وفوفو الضفدع",
- "thumbnail_text": "نحب الحيوانات",
- "thumbnail_prompt": "Lulu and Bibo smiling with a small green frog named Fofo at a sunny pond, medium shot",
- "style": "cine",
- "scenes": [
-  {
-   "narration": "فِي يَوْمٍ مُشْمِسٍ، ذَهَبَ لُولُو وَبِيبُو إِلَى الْبُحَيْرَةِ الصَّغِيرَةِ. كَانَ الْهَوَاءُ لَطِيفًا، وَالْأَزْهَارُ مُلَوَّنَةً.",
-   "on_screen": "يَوْمٌ مُشْمِسٌ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Lulu and Bibo walk to a small sparkling lake in a flowery meadow, sunny day, golden light (reference: frames 1A/1B); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "رَأَيَا ضِفْدَعًا صَغِيرًا اسْمُهُ فُوفُو، يَقِفُ حَزِينًا بِجَانِبِ الْمَاءِ. سَأَلَهُ لُولُو: لِمَاذَا أَنْتَ حَزِينٌ يَا فُوفُو؟",
-   "on_screen": "فُوفُو حَزِينٌ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Lulu and Bibo kindly ask a small sad green cartoon frog named Fofo standing at the lake edge, soft light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "قَالَ فُوفُو: كُرَتِي سَقَطَتْ فِي الْمَاءِ، وَلَا أَسْتَطِيعُ إِخْرَاجَهَا.",
-   "on_screen": "الْكُرَةُ فِي الْمَاءِ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "A small colorful ball floats in the middle of the lake while Fofo points to it sadly, Lulu and Bibo watching; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "فَكَّرَ الْأَصْدِقَاءُ قَلِيلًا. قَالَ بِيبُو: أَنَا أَعْرِفُ! خُرْطُومِي يَسْتَطِيعُ أَنْ يَسْحَبَ الْكُرَةَ.",
-   "on_screen": "بِيبُو يَعْرِفُ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Bibo has a bright idea with a happy face, pointing at his own trunk, Lulu and Fofo look amazed; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "مَدَّ بِيبُو خُرْطُومَهُ فِي الْمَاءِ، وَأَمْسَكَ لُولُو ذَيْلَهُ حَتَّى لَا يَقَعَ. عَمِلَا مَعًا بِتَعَاوُنٍ جَمِيلٍ.",
-   "on_screen": "نَتَعَاوَنُ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Bibo stretches his trunk over the water toward the ball while Lulu holds Bibo's tail from behind to keep him steady, teamwork, splashes (reference: frame 3); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "وَخَرَجَتِ الْكُرَةُ مِنَ الْمَاءِ! قَفَزَ فُوفُو فَرَحًا وَقَالَ: شُكْرًا لَكُمَا يَا أَصْدِقَائِي الطَّيِّبِينَ!",
-   "on_screen": "شُكْرًا يَا أَصْدِقَائِي",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Fofo the frog jumps with joy holding his ball, water droplets sparkling, Lulu and Bibo cheering; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "ثُمَّ جَاءَتْ سَمَكَةٌ صَغِيرَةٌ وَفَرَاشَةٌ مُلَوَّنَةٌ وَسُلَحْفَاةٌ بَطِيئَةٌ. قَالَ لُولُو: كُلُّ الْحَيَوَانَاتِ أَصْدِقَاؤُنَا، وَيَجِبُ أَنْ نُحِبَّهَا وَنَرْفُقَ بِهَا.",
-   "on_screen": "كُلُّ الْحَيَوَانَاتِ أَصْدِقَاؤُنَا",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "A small fish, a colorful butterfly and a slow turtle gather around Lulu and Bibo at the lake, friendly gentle mood; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "لَعِبَ الْجَمِيعُ مَعًا حَوْلَ الْبُحَيْرَةِ، وَضَحِكُوا كَثِيرًا. وَقَالَ بِيبُو: عِنْدَمَا نَتَعَاوَنُ، يَصِيرُ كُلُّ شَيْءٍ أَسْهَلَ.",
-   "on_screen": "نَلْعَبُ مَعًا",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Everyone plays together around the lake, Lulu, Bibo, Fofo and the little animals laughing, warm late afternoon light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  },
-  {
-   "narration": "تَعَلَّمْنَا الْيَوْمَ أَنْ نُحِبَّ الْحَيَوَانَاتِ وَأَنْ نَتَعَاوَنَ. شُكْرًا لَكُمْ يَا أَصْدِقَائِي، وَإِلَى اللِّقَاءِ.",
-   "on_screen": "إِلَى اللِّقَاءِ",
-   "obj": null,
-   "count": 1,
-   "cast": [
-    "lulu",
-    "bibo"
-   ],
-   "image_prompt": "Lulu and Bibo wave goodbye with Fofo at golden sunset by the lake (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": ""
-  }
- ]
+  "title": "لولو وبيبو وزيزي: الشجاعة أن نساعد من نحب",
+  "description": "#قصص_أطفال #لولو_وبيبو #حكايات_جدو #قصص_للأطفال\n\nقصة قصيرة للأطفال مع لولو وبيبو: كيف تغلّب لولو على خوفه ليساعد العصفورة الصغيرة زيزي. الشجاعة أن نساعد من نحب.",
+  "tags": [
+    "قصص أطفال",
+    "الشجاعة",
+    "مساعدة الأصدقاء",
+    "لولو وبيبو",
+    "زيزي",
+    "حكايات جدو"
+  ],
+  "hook_title": "لولو والعصفورة زيزي",
+  "thumbnail_text": "لولو والشجاعة",
+  "thumbnail_prompt": "Lulu smiling bravely next to Bibo with a small sparrow on his paw, forest, medium shot",
+  "style": "cine",
+  "scenes": [
+    {
+      "narration": "فِي صَبَاحٍ جَمِيلٍ، خَرَجَ لُولُو وَبِيبُو لِلنُّزْهَةِ فِي الْغَابَةِ. كَانَتِ الشَّمْسُ دَافِئَةً، وَالطُّيُورُ تُغَنِّي، وَالْأَصْدِقَاءُ سُعَدَاءُ.",
+      "on_screen": "نزهة الصباح",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu and Bibo walk happily on a forest path, golden morning light shafts, birds in the trees, ferns and wildflowers (reference: contact-sheet frames 1A and 3); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "فَجْأَةً سَمِعَا صَوْتًا ضَعِيفًا يَقُولُ: ثِيو، ثِيو! نَظَرَ لُولُو حَوْلَهُ وَقَالَ: مَنْ هُنَاكَ؟",
+      "on_screen": "صَوْتٌ ضَعِيفٌ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu and Bibo stop and listen with curious faces, ears perked, looking around in a sunlit forest; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "رَأَيَا عُصْفُورَةً صَغِيرَةً اسْمُهَا زِيزِي، سَقَطَ عُشُّهَا مِنَ الشَّجَرَةِ الْعَالِيَةِ. كَانَتْ تَبْكِي وَتَقُولُ: أَنَا خَائِفَةٌ.",
+      "on_screen": "زِيزِي الصَّغِيرَةُ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu and Bibo look down kindly at a tiny sad cute sparrow chick named Zizi next to a fallen nest at the foot of a tall tree, soft light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "خَافَ لُولُو قَلِيلًا لِأَنَّ الشَّجَرَةَ عَالِيَةٌ جِدًّا. لَكِنَّهُ تَذَكَّرَ أَنَّ الصَّدِيقَ يُسَاعِدُ صَدِيقَهُ، فَأَخَذَ نَفَسًا عَمِيقًا.",
+      "on_screen": "لُولُو يَخَافُ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu"
+      ],
+      "image_prompt": "Lulu looks up at a very tall tree with a worried face then a determined face, taking a deep breath, low angle, light shafts; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "قَالَ بِيبُو: أَنَا مَعَكَ يَا لُولُو! وَقَفَ بِيبُو تَحْتَ الشَّجَرَةِ، وَمَدَّ خُرْطُومَهُ الْقَوِيَّ لِيَكُونَ دَرَجًا لِصَدِيقِهِ.",
+      "on_screen": "بِيبُو مَعَكَ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Bibo stands under the tree and lifts his trunk like a step to help Lulu climb, encouraging smile; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "صَعِدَ لُولُو خُطْوَةً خُطْوَةً، وَلَمْ يَنْظُرْ إِلَى الْأَسْفَلِ. وَصَلَ إِلَى الْغُصْنِ الْعَالِي وَأَمْسَكَ الْعُشَّ بِحَذَرٍ.",
+      "on_screen": "خُطْوَةً خُطْوَةً",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu"
+      ],
+      "image_prompt": "Lulu climbs a thick branch carefully and holds a small bird nest in both paws, treetop view with soft golden light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "أَعَادَ لُولُو الْعُشَّ إِلَى مَكَانِهِ عَلَى الْغُصْنِ بِحَذَرٍ، ثُمَّ نَزَلَ بِهُدُوءٍ. ضَحِكَتْ زِيزِي وَقَالَتْ: شُكْرًا لَكُمَا يَا أَصْدِقَائِي!",
+      "on_screen": "شُكْرًا يَا أَصْدِقَائِي",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu places the small bird nest back safely on the high branch, then climbs down calmly to Bibo waiting below, treetop golden light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "قَالَ لُولُو: كُنْتُ خَائِفًا، لَكِنَّ الْقَلْبَ الْكَبِيرَ أَقْوَى مِنَ الْخَوْفِ. وَابْتَسَمَ بِيبُو وَقَالَ: وَالصَّدِيقُ الطَّيِّبُ يُسَاعِدُ دَائِمًا.",
+      "on_screen": "الْقَلْبُ الْكَبِيرُ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu and Bibo sit together on a mossy rock smiling proudly, forest stream behind, light shafts (reference: frame 3); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    },
+    {
+      "narration": "عَادَ الْأَصْدِقَاءُ مَعًا وَهُمْ فَرِحُونَ. وَتَعَلَّمْنَا الْيَوْمَ: الشَّجَاعَةُ أَنْ نُسَاعِدَ مَنْ نُحِبُّ، وَأَنْ نَطْلُبَ الْمُسَاعَدَةَ مِنَ الْكِبَارِ عِنْدَ الْخَطَرِ. شُكْرًا لَكُمْ، وَإِلَى اللِّقَاءِ.",
+      "on_screen": "إِلَى اللِّقَاءِ",
+      "obj": null,
+      "count": 1,
+      "cast": [
+        "lulu",
+        "bibo"
+      ],
+      "image_prompt": "Lulu and Bibo walk home together waving goodbye at golden sunset over a meadow (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+      "search": ""
+    }
+  ]
 }
