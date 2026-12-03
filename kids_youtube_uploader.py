@@ -14,6 +14,7 @@ PRIVACY = os.getenv("PRIVACY_STATUS", "public")       # public / unlisted / priv
 PUBLISH_HOUR_UTC = os.getenv("PUBLISH_HOUR_UTC", "15")  # scheduled public release hour (15 UTC = 17:00 Cairo, after school); "" = publish immediately
 MAKE_SHORT = os.getenv("MAKE_SHORT", "true").lower() == "true"
 DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"  # build video, skip upload
+VOICE_DIR = os.getenv("VOICE_DIR", "").strip()  # optional: pre-generated voice_XX.mp3 (cloned voice); never falls back to stock TTS when set
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 
@@ -26,6 +27,14 @@ async def _tts_all(scenes):
     paths = []
     for i, s in enumerate(scenes):
         p = f"{OUT}/voice_{i:02d}.mp3"
+        if VOICE_DIR:
+            import shutil as _sh
+            src = os.path.join(VOICE_DIR, f"voice_{i:02d}.mp3")
+            if not os.path.exists(src):
+                raise RuntimeError(f"VOICE_DIR is set but {src} is missing - refusing to fall back to stock TTS")
+            _sh.copy(src, p)
+            paths.append(p)
+            continue
         for attempt in range(3):
             try:
                 await edge_tts.Communicate(s["narration"], VOICE, rate=RATE).save(p)
