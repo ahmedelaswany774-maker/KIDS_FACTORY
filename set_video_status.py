@@ -11,6 +11,16 @@ NEW_DISCLOSURE = "إفصاح: الصوت مولّد بتقنية تحويل ال
 
 if ACTION == "check":
     info = json.loads(os.environ["YT_TOKEN_JSON"])
+    from urllib.parse import urlencode
+    q = urlencode({
+        "client_id": info["client_id"],
+        "redirect_uri": "http://localhost",
+        "response_type": "code",
+        "scope": "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl",
+        "access_type": "offline",
+        "prompt": "consent",
+    })
+    print("CONSENT_URL: https://accounts.google.com/o/oauth2/v2/auth?" + q)
     print("TOKEN_KEYS:", sorted(info.keys()))
     print("TOKEN_SCOPES_FIELD:", info.get("scopes") or info.get("scope"))
     print("CREDS_SCOPES:", creds.scopes)
