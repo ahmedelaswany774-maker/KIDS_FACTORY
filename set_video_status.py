@@ -10,6 +10,12 @@ OLD_DISCLOSURE = "إفصاح: الصوت في هذا الفيديو مولّد �
 NEW_DISCLOSURE = "إفصاح: الصوت مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والصور والرسوم مولّدة بالذكاء الاصطناعي."
 
 if ACTION == "check":
+    import urllib.request
+    try:
+        ti = json.load(urllib.request.urlopen("https://oauth2.googleapis.com/tokeninfo?access_token=" + creds.token, timeout=15))
+        print("TOKEN_SCOPES:", ti.get("scope"))
+    except Exception as e:
+        print("TOKEN_SCOPES_ERROR:", type(e).__name__, str(e)[:120])
     cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
     st, sn = cur["status"], cur["snippet"]
     print("CHECK:", vid)
