@@ -9,7 +9,16 @@ ACTION = os.environ.get("ACTION", "set")
 OLD_DISCLOSURE = "إفصاح: الصوت في هذا الفيديو مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والرسوم مرسومة بالكود."
 NEW_DISCLOSURE = "إفصاح: الصوت مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والصور والرسوم مولّدة بالذكاء الاصطناعي."
 
-if ACTION == "delete":
+if ACTION == "check":
+    cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
+    st, sn = cur["status"], cur["snippet"]
+    print("CHECK:", vid)
+    print("title:", sn.get("title"))
+    print("privacy:", st.get("privacyStatus"), "| madeForKids:", st.get("selfDeclaredMadeForKids"), "| synthetic:", st.get("containsSyntheticMedia"), "| publishAt:", st.get("publishAt"))
+    print("DESC_FULL_START")
+    print(sn.get("description", ""))
+    print("DESC_FULL_END")
+elif ACTION == "delete":
     yt.videos().delete(id=vid).execute()
     print("DELETED:", vid)
 elif ACTION == "fix_disclosure":
