@@ -95,6 +95,9 @@ elif ACTION == "upload_file":
             print("Thumbnail failed:", e)
 else:
     cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
-    cur["status"]["privacyStatus"] = os.environ.get("PRIVACY", "public")
+    _priv = os.environ.get("PRIVACY", "public")
+    cur["status"]["privacyStatus"] = _priv
+    if _priv == "public":
+        cur["status"].pop("publishAt", None)
     resp = yt.videos().update(part="snippet,status", body=cur).execute()
     print("SET:", resp["id"], resp["status"]["privacyStatus"])
