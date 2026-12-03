@@ -22,6 +22,16 @@ if ACTION == "check":
     print("DESC_FULL_START")
     print(sn.get("description", ""))
     print("DESC_FULL_END")
+elif ACTION == "captions_probe":
+    # Dry probe: captions.insert without a media body. 403 insufficientPermissions = scope missing.
+    # 400 (media required / validation) = scope accepted, nothing written.
+    from googleapiclient.errors import HttpError
+    try:
+        yt.captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "ar", "name": "probe", "isDraft": True}}).execute()
+        print("PROBE_RESULT: unexpected success (would have created draft)")
+    except HttpError as e:
+        print("PROBE_HTTP:", e.resp.status)
+        print("PROBE_BODY:", e.content.decode("utf-8")[:600])
 elif ACTION == "delete":
     yt.videos().delete(id=vid).execute()
     print("DELETED:", vid)
