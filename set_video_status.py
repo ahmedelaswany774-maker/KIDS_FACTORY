@@ -21,6 +21,17 @@ if ACTION == "check":
 elif ACTION == "delete":
     yt.videos().delete(id=vid).execute()
     print("DELETED:", vid)
+elif ACTION == "set_full_description":
+    # Replace the whole description with the QA-approved text from set_description.json; keep privacy; flag synthetic.
+    req = json.load(open("set_description.json", encoding="utf-8"))
+    cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
+    cur["snippet"]["description"] = req["description"]
+    cur["status"]["containsSyntheticMedia"] = True
+    resp = yt.videos().update(part="snippet,status", body=cur).execute()
+    print("DESC_SET:", resp["id"], "| synthetic:", resp["status"].get("containsSyntheticMedia"))
+    print("DESC_FULL_START")
+    print(resp["snippet"]["description"])
+    print("DESC_FULL_END")
 elif ACTION == "fix_disclosure":
     # Swap the wrong "code-drawn" disclosure for the AI-generated one and set the altered-content flag.
     cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
