@@ -4,9 +4,51 @@ from googleapiclient.discovery import build
 creds = Credentials.from_authorized_user_info(json.loads(os.environ["YT_TOKEN_JSON"]))
 yt = build("youtube", "v3", credentials=creds)
 vid = os.environ["VIDEO_ID"]
-if os.environ.get("ACTION") == "delete":
+ACTION = os.environ.get("ACTION", "set")
+
+OLD_DISCLOSURE = "إفصاح: الصوت في هذا الفيديو مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والرسوم مرسومة بالكود."
+NEW_DISCLOSURE = "إفصاح: الصوت مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والصور والرسوم مولّدة بالذكاء الاصطناعي."
+
+if ACTION == "delete":
     yt.videos().delete(id=vid).execute()
     print("DELETED:", vid)
+elif ACTION == "fix_disclosure":
+    # Swap the wrong "code-drawn" disclosure for the AI-generated one and set the altered-content flag.
+    cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
+    desc = cur["snippet"]["description"]
+    if OLD_DISCLOSURE in desc:
+        cur["snippet"]["description"] = desc.replace(OLD_DISCLOSURE, NEW_DISCLOSURE)
+        print("description: old disclosure replaced")
+    elif NEW_DISCLOSURE in desc:
+        print("description: new disclosure already present")
+    else:
+        cur["snippet"]["description"] = desc.rstrip() + "\n\n" + NEW_DISCLOSURE
+        print("description: WARNING no known disclosure found, appended new one")
+    cur["status"]["containsSyntheticMedia"] = True
+    resp = yt.videos().update(part="snippet,status", body=cur).execute()
+    print("FIXED:", resp["id"], "| synthetic:", resp["status"].get("containsSyntheticMedia"))
+    print("DESC_TAIL:", resp["snippet"]["description"][-260:])
+elif ACTION == "upload_file":
+    # Upload a prebuilt, QA-passed video committed to the repo; metadata from upload_request.json.
+    from googleapiclient.http import MediaFileUpload
+    req = json.load(open("upload_request.json", encoding="utf-8"))
+    body = {"snippet": {"title": req["title"][:100], "description": req["description"], "tags": req["tags"],
+                        "categoryId": "27", "defaultLanguage": "ar", "defaultAudioLanguage": "ar"},
+            "status": {"privacyStatus": os.environ.get("PRIVACY", "unlisted"),
+                       "selfDeclaredMadeForKids": True, "containsSyntheticMedia": True}}
+    r = yt.videos().insert(part="snippet,status", body=body,
+                           media_body=MediaFileUpload(req["file"], chunksize=-1, resumable=True))
+    resp = None
+    while resp is None:
+        _, resp = r.next_chunk()
+    new_id = resp["id"]
+    print("UPLOADED:", new_id, "https://www.youtube.com/watch?v=" + new_id)
+    if req.get("thumbnail") and os.path.exists(req["thumbnail"]):
+        try:
+            yt.thumbnails().set(videoId=new_id, media_body=MediaFileUpload(req["thumbnail"], mimetype="image/jpeg")).execute()
+            print("Thumbnail set")
+        except Exception as e:
+            print("Thumbnail failed:", e)
 else:
     cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
     cur["status"]["privacyStatus"] = os.environ.get("PRIVACY", "public")

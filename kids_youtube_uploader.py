@@ -17,6 +17,10 @@ DRY_RUN = os.getenv("DRY_RUN", "false").lower() == "true"  # build video, skip u
 OUT = "out"
 os.makedirs(OUT, exist_ok=True)
 
+# AI-content disclosure, by art style: cinematic/AI images vs code-drawn vector art.
+DISCLOSURE_AI = "إفصاح: الصوت مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والصور والرسوم مولّدة بالذكاء الاصطناعي."
+DISCLOSURE_CODE_ART = "إفصاح: الصوت في هذا الفيديو مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والرسوم مرسومة بالكود."
+
 
 async def _tts_all(scenes):
     paths = []
@@ -46,7 +50,7 @@ def upload(yt, path, title, desc, tags):
     body = {"snippet": {"title": title[:100], "description": desc, "tags": tags, "categoryId": "27",
                         "defaultLanguage": "ar", "defaultAudioLanguage": "ar"},
             # selfDeclaredMadeForKids is the writable field (madeForKids is read-only and derived from it).
-            "status": {"privacyStatus": PRIVACY, "selfDeclaredMadeForKids": True}}
+            "status": {"privacyStatus": PRIVACY, "selfDeclaredMadeForKids": True, "containsSyntheticMedia": True}}
     if PRIVACY == "public" and PUBLISH_HOUR_UTC.strip():
         from datetime import datetime, timedelta, timezone
         now = datetime.now(timezone.utc)
@@ -84,6 +88,7 @@ def main():
     imgs = []
     CINE = os.getenv("CINE_STYLE", "1") == "1" and d.get("style") != "vector"  # STYLE-CINE: approved cinematic 3D style for every scene
     VECTOR = ksg.MODE == "edu" and os.getenv("EDU_STYLE", "vector") == "vector"
+    disclosure = DISCLOSURE_CODE_ART if VECTOR else DISCLOSURE_AI  # code-drawn vector art keeps the old wording
     if CINE:
         import glob as _g, shutil as _sh
         premade = sorted(_g.glob("premade/scene_*.png") + _g.glob("premade/scene_*.jpg"))
@@ -145,7 +150,7 @@ def main():
     if DRY_RUN:
         print("DRY_RUN: skipping upload"); return
     yt = youtube()
-    vid = upload(yt, f"{OUT}/story.mp4", title, d["description"] + "\n\nإفصاح: الصوت في هذا الفيديو مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والرسوم مرسومة بالكود.", tags)
+    vid = upload(yt, f"{OUT}/story.mp4", title, d["description"] + "\n\n" + disclosure, tags)
     url = f"https://www.youtube.com/watch?v={vid}"
     print("Uploaded:", url)
     if ksg.MODE == "edu" and not d.get("_override"):
@@ -160,7 +165,7 @@ def main():
         print("Thumbnail failed:", e)
     if MAKE_SHORT:
         sid = upload(yt, f"{OUT}/short.mp4", f"{title} #Shorts",
-                     f"{d['description']}\n\nالقصة كاملة: {url}\n#Shorts #قصص_أطفال\n\nإفصاح: الصوت في هذا الفيديو مولّد بتقنية تحويل النص إلى كلام (صوت اصطناعي)، والرسوم مرسومة بالكود.", tags + ["Shorts"])
+                     f"{d['description']}\n\nالقصة كاملة: {url}\n#Shorts #قصص_أطفال\n\n" + disclosure, tags + ["Shorts"])
         print("Short:", f"https://www.youtube.com/shorts/{sid}")
 
 
