@@ -14,30 +14,55 @@
  "style": "cine",
  "scenes": [
   {
-   "narration": "فِي صَبَاحٍ جَمِيلٍ، كَانَ لُولُو الثَّعْلَبُ يَلْعَبُ فِي الْحَدِيقَةِ الْخَضْرَاءِ بِبَالُونَتِهِ الْحَمْرَاءِ. قَفَزَ فَرَحًا وَقَالَ: مَا أَجْمَلَ هَذِهِ الْبَالُونَةَ!",
-   "on_screen": "لولو والبالونة",
+   "narration": "فِي صَبَاحٍ جَمِيلٍ يَا أَصْحَابِي، كَانَ لُولُو الثَّعْلَبُ بِيَلْعَبَ فِي الْحَدِيقَةِ الْخَضْرَا بِبَالُونَتَهُ الْحَمْرَا. قَفَزَ مِنَ الْفَرْحَةِ وَقَالَ: يَا حَلَاوَةِ الْبَالُونَةِ دِي!",
+   "on_screen": "لُولُو وَالْبَالُونَةِ",
    "obj": "red balloon",
    "count": 1,
    "cast": [
     "lulu"
    ],
    "image_prompt": "Lulu the fox cub jumps happily holding the string of a big glossy red balloon in a green meadow garden, morning mist, golden sun shafts, flowers and a dirt path (reference: contact-sheet frames 1A and 6); the balloon is a glossy saturated red (#D7263D) helium balloon, soft specular highlight top-left, subtle warm rim light, a thin white string with a small knot, same lighting as the red kite in frame 6; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": "red balloon"
+   "search": "red balloon",
+   "beats": [
+    {
+     "phrase": "بِيَلْعَبَ",
+     "char": "lulu",
+     "action": "يرمي البالونة ويمسك الخيط، يقفز بمرح"
+    }
+   ]
   },
   {
-   "narration": "فَجْأَةً، هَبَّتْ رِيحٌ قَوِيَّةٌ، وَحَمَلَتِ الْبَالُونَةَ بَعِيدًا فِي السَّمَاءِ. حَزِنَ لُولُو وَقَالَ: بَالُونَتِي! ذَهَبَتْ بَالُونَتِي!",
-   "on_screen": "هَبَّتِ الرِّيحُ",
+   "narration": "فَجْأَةً، جَتْ رِيحٌ قَوِيَّةٌ وَطَارَتْ بِالْبَالُونَةِ بَعِيدٌ فِي السَّمَا. لُولُو زَعِلَ وَقَالَ: بَالُونَتِي! رَاحَتْ بَالُونَتِي!",
+   "on_screen": "طَارَتِ الْبَالُونَةِ",
    "obj": "red balloon",
    "count": 1,
    "cast": [
     "lulu"
    ],
    "image_prompt": "Strong wind: the red balloon floats far away into a wide cloudy sky while sad Lulu reaches up with his paw, windblown grass and scarf, dramatic moving clouds (reference: frame 6 sky); the balloon is a glossy saturated red (#D7263D) helium balloon, soft specular highlight top-left, subtle warm rim light, a thin white string with a small knot, same lighting as the red kite in frame 6; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": "red balloon"
+   "search": "red balloon",
+   "beats": [
+    {
+     "phrase": "جَتْ رِيحٌ",
+     "char": "lulu",
+     "action": "الأوراق تتطاير وخيط البالونة يفلت"
+    },
+    {
+     "phrase": "بَعِيدٌ فِي السَّمَا",
+     "char": "lulu",
+     "action": "البالونة تصعد بعيدًا ولولو يمد يده خلفها"
+    },
+    {
+     "phrase": "بَالُونَتِي",
+     "char": "lulu",
+     "action": "أذناه تنخفضان وذراعاه تسقطان، ملامح حزينة",
+     "speak": true
+    }
+   ]
   },
   {
-   "narration": "جَاءَ بِيبُو الْفِيلُ اللَّطِيفُ مُسْرِعًا وَقَالَ: لَا تَحْزَنْ يَا لُولُو، الصَّدِيقُ يُسَاعِدُ صَدِيقَهُ.",
-   "on_screen": "الصَّدِيقُ يُسَاعِدُ",
+   "narration": "جَاءَ بِيبُو الْفِيلُ اللَّطِيفُ يِجْرِي وَقَالَ: مَتْزَعَلْشَ يَا لُولُو، الصَّدِيقُ بِيْسَاعِدَ صَاحِبَهُ.",
+   "on_screen": "الصَّدِيقُ بِيْسَاعِدَ",
    "obj": "red balloon",
    "count": 1,
    "cast": [
@@ -45,11 +70,24 @@
     "bibo"
    ],
    "image_prompt": "Bibo the baby elephant runs in and gently comforts Lulu with a caring look, meadow path, soft golden light (reference: frame 1B); the balloon is a glossy saturated red (#D7263D) helium balloon, soft specular highlight top-left, subtle warm rim light, a thin white string with a small knot, same lighting as the red kite in frame 6; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": "red balloon"
+   "search": "red balloon",
+   "beats": [
+    {
+     "phrase": "جَاءَ بِيبُو",
+     "char": "bibo",
+     "action": "يدخل مسرعًا بخطوات صغيرة سريعة"
+    },
+    {
+     "phrase": "مَتْزَعَلْشَ",
+     "char": "bibo",
+     "action": "يربّت على كتف لولو بخرطومه",
+     "speak": true
+    }
+   ]
   },
   {
-   "narration": "مَدَّ بِيبُو خُرْطُومَهُ الطَّوِيلَ نَحْوَ الْبَالُونَةِ الْعَالِقَةِ فَوْقَ الشَّجَرَةِ، وَالْتَقَطَهَا بِرِفْقٍ. صَفَّقَ لُولُو فَرَحًا: أَحْسَنْتَ يَا بِيبُو!",
-   "on_screen": "أَحْسَنْتَ يَا بِيبُو",
+   "narration": "بِيبُو مَدَّ خُرْطُومَهُ الطُّوِلْ لِلْبَالُونَةِ الْعَلْقَانَةِ فَوْقَ الشَّجَرَةِ، وَمَسَكَهَا بِرِفْقٍ. لُولُو صَفَّقَ مِنَ الْفَرْحَةِ: بِرَافُو عَلَيْكَ يَا بِيبُو!",
+   "on_screen": "بِرَافُو بِيبُو",
    "obj": "red balloon",
    "count": 1,
    "cast": [
@@ -57,10 +95,22 @@
     "bibo"
    ],
    "image_prompt": "Bibo stretches his long trunk up and gently catches the red balloon stuck in a tree branch while Lulu claps with joy, sunlit forest edge with light shafts (reference: frame 3); the balloon is a glossy saturated red (#D7263D) helium balloon, soft specular highlight top-left, subtle warm rim light, a thin white string with a small knot, same lighting as the red kite in frame 6; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": "red balloon"
+   "search": "red balloon",
+   "beats": [
+    {
+     "phrase": "مَدَّ خُرْطُومَهُ",
+     "char": "bibo",
+     "action": "الخرطوم يمتد لأعلى نحو الشجرة"
+    },
+    {
+     "phrase": "مَسَكَهَا",
+     "char": "bibo",
+     "action": "الخرطوم يلتف حول خيط البالونة برفق"
+    }
+   ]
   },
   {
-   "narration": "رَبَطَ لُولُو الْبَالُونَةَ بِخَيْطٍ مَتِينٍ، وَقَالَ: شُكْرًا يَا بِيبُو، أَنْتَ صَدِيقِي الْحَقِيقِيُّ! وَلَعِبَ الصَّدِيقَانِ مَعًا حَتَّى الْمَسَاءِ.",
+   "narration": "لُولُو رَبَطَ الْبَالُونَةَ بِخَيْطٍ قَوِيٍّ، وَقَالَ: شُكْرًا يَا بِيبُو، إِنْتَ صَاحِبِي الْحَقِيقِيُّ! وَالصَّاحِبَيْنِ لِعِبُوا مَعَ بَعْضٍ لِحَدِّ الْمَسَا.",
    "on_screen": "شُكْرًا يَا بِيبُو",
    "obj": "red balloon",
    "count": 1,
@@ -69,7 +119,21 @@
     "bibo"
    ],
    "image_prompt": "Lulu ties the red balloon to a string and hugs Bibo, golden sunset over rolling hills, warm glow and floating dust motes (reference: frame 5); the balloon is a glossy saturated red (#D7263D) helium balloon, soft specular highlight top-left, subtle warm rim light, a thin white string with a small knot, same lighting as the red kite in frame 6; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-   "search": "red balloon"
+   "search": "red balloon",
+   "beats": [
+    {
+     "phrase": "رَبَطَ",
+     "char": "lulu",
+     "action": "لقطة قريبة: الأطراف تربط الخيط"
+    },
+    {
+     "phrase": "شُكْرًا يَا بِيبُو",
+     "char": "lulu",
+     "action": "يقفز فرحًا ويعانق بيبو",
+     "speak": true
+    }
+   ]
   }
- ]
+ ],
+ "style_note": "عامية مصرية دافية بمخاطبة مباشرة للأطفال (قرار أحمد 2026-12-03)"
 }

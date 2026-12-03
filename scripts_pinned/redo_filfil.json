@@ -1,131 +1,277 @@
 {
-  "title": "فيلفيل والابتسامة السحرية",
-  "description": "#قصص_أطفال #لولو_وبيبو #حكايات_جدو #قصص_للأطفال\n\nقصة قصيرة للأطفال مع لولو وبيبو وفيلفيل: نقبل كل صديق كما هو، ولا نسخر من أحد أبدًا، فالمحبة تجعل العالم أجمل.",
-  "tags": [
-    "قصص أطفال",
-    "فيلفيل",
-    "قبول الآخر",
-    "الصداقة",
-    "لولو وبيبو",
-    "حكايات جدو"
-  ],
-  "hook_title": "فيلفيل والابتسامة السحرية",
-  "thumbnail_text": "ابتسامة فيلفيل",
-  "thumbnail_prompt": "Filfil the blue elephant with the red scarf smiling a big happy smile, Lulu and Bibo beside him, meadow, medium shot",
-  "style": "cine",
-  "scenes": [
+ "title": "فيلفيل والابتسامة السحرية",
+ "description": "#قصص_أطفال #لولو_وبيبو #حكايات_جدو #قصص_للأطفال\n\nقصة قصيرة للأطفال مع لولو وبيبو وفيلفيل: نقبل كل صديق كما هو، ولا نسخر من أحد أبدًا، فالمحبة تجعل العالم أجمل.",
+ "tags": [
+  "قصص أطفال",
+  "فيلفيل",
+  "قبول الآخر",
+  "الصداقة",
+  "لولو وبيبو",
+  "حكايات جدو"
+ ],
+ "hook_title": "فيلفيل والابتسامة السحرية",
+ "thumbnail_text": "ابتسامة فيلفيل",
+ "thumbnail_prompt": "Filfil the blue elephant with the red scarf smiling a big happy smile, Lulu and Bibo beside him, meadow, medium shot",
+ "style": "cine",
+ "scenes": [
+  {
+   "narration": "فِي يَوْمٍ جَمِيلٍ يَا أَصْحَابِي، رَاحَ فِيلْفِيلُ الْفِيلُ الصَّغِيرُ حَدِيقَةَ اللَّعِبِ أَوَّلَ مَرَّةٍ. كَانَ لَابِسٌ وِشَاحَهُ الْأَحْمَرَ، وَقَلْبُهُ يَدُقُّ بِسُرْعَةٍ.",
+   "on_screen": "فِيلْفِيلُ الْجَدِيدُ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "filfil"
+   ],
+   "image_prompt": "Filfil the light-blue baby elephant with a red neckerchief arrives shyly at a sunny play meadow, small steps, nervous face (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
     {
-      "narration": "جَاءَ فِيلْفِيلُ الْفِيلُ الصَّغِيرُ إِلَى حَدِيقَةِ اللَّعِبِ لِأَوَّلِ مَرَّةٍ. كَانَ يَرْتَدِي وِشَاحَهُ الْأَحْمَرَ، وَقَلْبُهُ يَدُقُّ بِسُرْعَةٍ.",
-      "on_screen": "فِيلْفِيلُ الْجَدِيدُ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "filfil"
-      ],
-      "image_prompt": "Filfil the light-blue baby elephant with a red neckerchief arrives shyly at a sunny play meadow, small steps, nervous face (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
+     "phrase": "رَاحَ فِيلْفِيلُ",
+     "char": "filfil",
+     "action": "يدخل الكادر ببطء بخطوات صغيرة مترددة"
     },
     {
-      "narration": "رَأَى لُولُو وَبِيبُو صَدِيقًا جَدِيدًا، فَقَالَا: أَهْلًا بِكَ! لَكِنَّ فِيلْفِيلَ كَانَ خَجُولًا، فَوَقَفَ وَحْدَهُ بَعِيدًا.",
-      "on_screen": "أَهْلًا بِكَ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf and Bibo the grey-blue elephant with a yellow bow wave hello in the distance while shy Filfil the light-blue baby elephant with a red neckerchief stands alone a little far away, golden meadow; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
+     "phrase": "وِشَاحَهُ الْأَحْمَرَ",
+     "char": "filfil",
+     "action": "الوشاح يتحرك بلطف مع الهواء"
     },
     {
-      "narration": "نَظَرَ فِيلْفِيلُ إِلَى الْأَصْدِقَاءِ يَلْعَبُونَ، وَقَالَ لِنَفْسِهِ: هَلْ سَيُحِبُّونَنِي؟ ثُمَّ ابْتَسَمَ ابْتِسَامَةً صَغِيرَةً.",
-      "on_screen": "ابْتِسَامَةٌ صَغِيرَةٌ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "filfil"
-      ],
-      "image_prompt": "Close medium shot of Filfil the light-blue baby elephant with a red neckerchief watching friends play far away, hopeful thoughtful face with a small shy smile, soft bokeh; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "اقْتَرَبَ مِنْهُ لُولُو وَقَالَ: لَا تَخَفْ يَا فِيلْفِيلُ، نَحْنُ نُحِبُّ أَنْ نَلْعَبَ مَعَكَ. الْكُلُّ مُخْتَلِفٌ، وَهَذَا جَمِيلٌ.",
-      "on_screen": "لَا تَخَفْ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf walks up to Filfil with a warm kind face and a friendly paw, Bibo the grey-blue elephant with a yellow bow smiling behind them, meadow light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "سَأَلَ بِيبُو: هَلْ تُحِبُّ الْكُرَةَ؟ قَالَ فِيلْفِيلُ: نَعَمْ! وَأُحِبُّ الْفَرَاشَاتِ أَيْضًا.",
-      "on_screen": "مَاذَا تُحِبُّ؟",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Bibo the grey-blue elephant with a yellow bow asks Filfil with a friendly face, a golden butterfly flutters nearby, Filfil the light-blue baby elephant with a red neckerchief looks delighted (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "بَدَأَ الثَّلَاثَةُ اللَّعِبَ مَعًا. ضَحِكَ فِيلْفِيلُ فَرَحًا، وَظَهَرَتْ ابْتِسَامَتُهُ الْكَبِيرَةُ الَّتِي أَضَاءَتِ الْحَدِيقَةَ كُلَّهَا.",
-      "on_screen": "نَلْعَبُ مَعًا",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief play together in a golden wheat field, Filfil the light-blue baby elephant with a red neckerchief laughing with a huge bright smile, glowing light (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "قَالَ لُولُو: ابْتِسَامَتُكَ سِحْرِيَّةٌ يَا فِيلْفِيلُ! فَرِحَ فِيلْفِيلُ وَقَالَ: شُكْرًا لَكُمَا لِأَنَّكُمَا أَحْبَبْتُمَانِي كَمَا أَنَا.",
-      "on_screen": "ابْتِسَامَةٌ سِحْرِيَّةٌ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf points admiringly at the smile of Filfil the light-blue baby elephant with a red neckerchief, while Filfil hugs his two friends, sparkles in the air; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "وَتَعَلَّمَ الْأَصْدِقَاءُ أَنْ يَقْبَلُوا كُلَّ صَدِيقٍ كَمَا هُوَ، وَأَلَّا يَسْخَرُوا مِنْ أَحَدٍ أَبَدًا. فَالْمَحَبَّةُ تَجْعَلُ الْعَالَمَ أَجْمَلَ.",
-      "on_screen": "نَقْبَلُ الْجَمِيعَ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief sit close together on a hilltop smiling, big warm sky, cozy mood (reference: frames 2 and 6); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
-    },
-    {
-      "narration": "غَرَبَتِ الشَّمْسُ، وَعَادَ الثَّلَاثَةُ مَعًا وَهُمْ سُعَدَاءُ. شُكْرًا لَكُمْ يَا أَصْدِقَائِي، وَإِلَى اللِّقَاءِ.",
-      "on_screen": "إِلَى اللِّقَاءِ",
-      "obj": null,
-      "count": 1,
-      "cast": [
-        "lulu",
-        "bibo",
-        "filfil"
-      ],
-      "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief walk home together at golden sunset waving goodbye (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
-      "search": ""
+     "phrase": "يَدُقُّ بِسُرْعَةٍ",
+     "char": "filfil",
+     "action": "يقف متوترًا، اهتزازة خفيفة في الجسم، أذنان منخفضتان"
     }
-  ]
+   ]
+  },
+  {
+   "narration": "لُولُو وَبِيبُو شَافُوا صَدِيقًا جَدِيدًا، وَقَالُوا: أَهْلًا بِيكَ! بَسْ فِيلْفِيلُ كَانَ خَجُولًا، وَقَفَ لِوَحْدَهُ بَعِيدًا.",
+   "on_screen": "أَهْلًا بِيكَ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf and Bibo the grey-blue elephant with a yellow bow wave hello in the distance while shy Filfil the light-blue baby elephant with a red neckerchief stands alone a little far away, golden meadow; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "شَافُوا",
+     "char": "lulu,bibo",
+     "action": "يلتفتان برؤوسهما نحو فيلفيل"
+    },
+    {
+     "phrase": "أَهْلًا بِيكَ",
+     "char": "lulu,bibo",
+     "action": "يلوّحان بحماس ويبتسمان",
+     "speak": true
+    },
+    {
+     "phrase": "وَقَفَ لِوَحْدَهُ",
+     "char": "filfil",
+     "action": "يتوقف، يخفض رأسه خجلًا، نصف خطوة للخلف"
+    }
+   ]
+  },
+  {
+   "narration": "فِيلْفِيلُ بَصَّ لِلْأَصْدِقَاءِ وَهُمَّا بِيَلْعَبُوا، وَقَالَ فِي نَفْسَهُ: هَيْحِبُّونِي؟ وَبَعْدَهَا ابْتَسَمَ ابْتِسَامَةً صَغِيرَةً.",
+   "on_screen": "ابْتِسَامَةٌ صَغِيرَةٌ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "filfil"
+   ],
+   "image_prompt": "Close medium shot of Filfil the light-blue baby elephant with a red neckerchief watching friends play far away, hopeful thoughtful face with a small shy smile, soft bokeh; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "بَصَّ",
+     "char": "filfil",
+     "action": "يراقب من بعيد والأصدقاء يلعبون في الخلفية"
+    },
+    {
+     "phrase": "هَيْحِبُّونِي؟",
+     "char": "filfil",
+     "action": "لقطة قريبة: عينان قلقتان وأذنان متهدلتان",
+     "speak": true
+    },
+    {
+     "phrase": "ابْتَسَمَ",
+     "char": "filfil",
+     "action": "ابتسامة صغيرة تكبر تدريجيًا"
+    }
+   ]
+  },
+  {
+   "narration": "لُولُو قَرِبَ مِنْهُ وَقَالَ: مَتْخَافْشَ يَا فِيلْفِيلُ، إِحْنَا بِنْحِبِّ نَلْعَبَ مَعَاكَ. كُلُّنَا مُخْتَلِفِينَ، وَدَا جَمِيلٌ.",
+   "on_screen": "مَتْخَافْشَ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf walks up to Filfil with a warm kind face and a friendly paw, Bibo the grey-blue elephant with a yellow bow smiling behind them, meadow light; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "قَرِبَ مِنْهُ",
+     "char": "lulu",
+     "action": "يمشي نحو فيلفيل بهدوء"
+    },
+    {
+     "phrase": "مَتْخَافْشَ",
+     "char": "lulu",
+     "action": "يفتح ذراعيه بترحاب",
+     "speak": true
+    },
+    {
+     "phrase": "مَعَاكَ",
+     "char": "filfil",
+     "action": "يرفع رأسه وتنتصب أذناه"
+    }
+   ]
+  },
+  {
+   "narration": "بِيبُو سَأَلَ: بِتْحِبِّ الْكُرَةَ؟ فِيلْفِيلُ قَالَ: أَيْوَا! وَبْحِبِّ الْفَرَاشَاتِ كَمَانَ.",
+   "on_screen": "بِتْحِبِّ إِيه؟",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Bibo the grey-blue elephant with a yellow bow asks Filfil with a friendly face, a golden butterfly flutters nearby, Filfil the light-blue baby elephant with a red neckerchief looks delighted (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "سَأَلَ",
+     "char": "bibo",
+     "action": "يرفع الكرة بخرطومه",
+     "speak": true
+    },
+    {
+     "phrase": "أَيْوَا",
+     "char": "filfil",
+     "action": "يهز رأسه بحماس",
+     "speak": true
+    },
+    {
+     "phrase": "الْفَرَاشَاتِ",
+     "char": "filfil",
+     "action": "فراشة تمر وعيناه تتبعانها"
+    }
+   ]
+  },
+  {
+   "narration": "الثَّلَاثَةُ بَدَأُوا يَلْعَبُوا مَعَ بَعْضٍ. فِيلْفِيلُ ضَحِكَ مِنْ قَلْبَهُ، وَظَهَرَتْ ابْتِسَامَتُهُ الْكَبِيرَةُ اللِّي نَوَّرَتِ الْحَدِيقَةَ كُلَّهَا.",
+   "on_screen": "نَلْعَبَ مَعَ بَعْضٍ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief play together in a golden wheat field, Filfil the light-blue baby elephant with a red neckerchief laughing with a huge bright smile, glowing light (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "بَدَأُوا",
+     "char": "lulu,bibo,filfil",
+     "action": "الكرة تتبادل بين الثلاثة"
+    },
+    {
+     "phrase": "ضَحِكَ",
+     "char": "filfil",
+     "action": "يضحك برأس مرفوع وخرطوم للأعلى"
+    },
+    {
+     "phrase": "نَوَّرَتِ",
+     "char": "filfil",
+     "action": "توهّج دافئ وشرارات حول الابتسامة"
+    }
+   ]
+  },
+  {
+   "narration": "لُولُو قَالَ: ابْتِسَامَتَكَ سِحْرِيَّةٌ يَا فِيلْفِيلُ! فِيلْفِيلُ فَرِحَ وَقَالَ: شُكْرًا لِيكُمَا لِأَنَّكُمَا حَبِّيتُمُونِي زَيَّ مَا أَنَا.",
+   "on_screen": "ابْتِسَامَةٌ سِحْرِيَّةٌ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf points admiringly at the smile of Filfil the light-blue baby elephant with a red neckerchief, while Filfil hugs his two friends, sparkles in the air; premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "قَالَ",
+     "char": "lulu",
+     "action": "يشير إلى ابتسامة فيلفيل",
+     "speak": true
+    },
+    {
+     "phrase": "فَرِحَ",
+     "char": "filfil",
+     "action": "قفزة فرح صغيرة",
+     "speak": true
+    }
+   ]
+  },
+  {
+   "narration": "وَالْأَصْدِقَاءُ اتْعَلَّمُوا يَتْقَبَّلُوا كُلَّ صَدِيقٍ زَيَّ مَا هُوَ، وَمَا يَسْخَرُوشْ مِنْ حَدٍّ أَبَدًا. الْمَحَبَّةُ بِتِخَلِّي الدُّنْيَا أَحْلَى.",
+   "on_screen": "نِتْقَبَّلْ بَعْضٍ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief sit close together on a hilltop smiling, big warm sky, cozy mood (reference: frames 2 and 6); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "يَتْقَبَّلُوا",
+     "char": "lulu,bibo,filfil",
+     "action": "حضن جماعي / أذرع على الأكتاف"
+    }
+   ]
+  },
+  {
+   "narration": "الشَّمْسُ غَرَبَتْ، وَالثَّلَاثَةُ رَجَعُوا مَعَ بَعْضٍ وَهُمَّا مَبْسُوطِينَ. شُكْرًا يَا أَصْحَابِي، وَإِلَى اللِّقَاءِ.",
+   "on_screen": "إِلَى اللِّقَاءِ",
+   "obj": null,
+   "count": 1,
+   "cast": [
+    "lulu",
+    "bibo",
+    "filfil"
+   ],
+   "image_prompt": "Lulu the fox with a blue scarf, Bibo the grey-blue elephant with a yellow bow and Filfil the light-blue baby elephant with a red neckerchief walk home together at golden sunset waving goodbye (reference: frame 5); premium Pixar-grade 3D look, soft fur strands, cinematic 35mm shallow depth of field, creamy bokeh, warm rim light, teal ambient shadows, no text",
+   "search": "",
+   "beats": [
+    {
+     "phrase": "غَرَبَتْ",
+     "char": "lulu,bibo,filfil",
+     "action": "السماء تتحول لألوان الغروب"
+    },
+    {
+     "phrase": "رَجَعُوا",
+     "char": "lulu,bibo,filfil",
+     "action": "يمشون معًا مبتعدين"
+    },
+    {
+     "phrase": "وَإِلَى اللِّقَاءِ",
+     "char": "lulu,bibo,filfil",
+     "action": "الثلاثة يلوّحون للكاميرا"
+    }
+   ]
+  }
+ ],
+ "style_note": "عامية مصرية دافية بمخاطبة مباشرة للأطفال (قرار أحمد 2026-12-03)"
 }
