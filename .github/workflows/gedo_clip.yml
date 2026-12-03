@@ -1,0 +1,21 @@
+name: gedo-clip-test
+on: workflow_dispatch
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install pillow numpy opencv-python-headless edge-tts
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg unzip
+      - name: Rhubarb 1.13.0
+        run: |
+          curl -sL -o rb.zip https://github.com/DanielSWolf/rhubarb-lip-sync/releases/download/v1.13.0/Rhubarb-Lip-Sync-1.13.0-Linux.zip
+          unzip -q rb.zip -d rb && chmod +x rb/*/rhubarb
+          echo "RHUBARB=$PWD/$(ls -d rb/*/)rhubarb" >> $GITHUB_ENV
+      - name: Build clip
+        working-directory: rig_gedo
+        run: time ./build_clip.sh line.txt gedo_clip.mp4
+      - uses: actions/upload-artifact@v4
+        with: { name: gedo_clip, path: rig_gedo/gedo_clip.mp4 }
