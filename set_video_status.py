@@ -72,6 +72,50 @@ elif ACTION == "fix_disclosure":
     resp = yt.videos().update(part="snippet,status", body=cur).execute()
     print("FIXED:", resp["id"], "| synthetic:", resp["status"].get("containsSyntheticMedia"))
     print("DESC_TAIL:", resp["snippet"]["description"][-260:])
+elif ACTION == "ai_flag_all":
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    vids = []
+    tok = None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
+        vids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    print("UPLOADS:", len(vids))
+    for i in range(0, len(vids), 50):
+        chunk = vids[i:i + 50]
+        res = yt.videos().list(part="status", id=",".join(chunk)).execute()
+        for it in res["items"]:
+            st = it["status"]
+            if st.get("containsSyntheticMedia") is True:
+                print("OK", it["id"], st.get("privacyStatus"))
+                continue
+            st["containsSyntheticMedia"] = True
+            try:
+                r2 = yt.videos().update(part="status", body={"id": it["id"], "status": st}).execute()
+                print("FLAGGED", it["id"], r2["status"].get("privacyStatus"), r2["status"].get("containsSyntheticMedia"))
+            except Exception as e:
+                print("FAIL", it["id"], str(e)[:200])
+elif ACTION == "ai_check_all":
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    vids = []
+    tok = None
+    while True:
+        r = yt.playlistItems().list(part="contentDetails", playlistId=pl, maxResults=50, pageToken=tok).execute()
+        vids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        tok = r.get("nextPageToken")
+        if not tok:
+            break
+    print("UPLOADS:", len(vids))
+    for i in range(0, len(vids), 50):
+        chunk = vids[i:i + 50]
+        res = yt.videos().list(part="status,snippet", id=",".join(chunk)).execute()
+        for it in res["items"]:
+            st = it["status"]
+            print("CHK", it["id"], "| privacy:", st.get("privacyStatus"), "| synthetic:", st.get("containsSyntheticMedia"), "|", (it["snippet"].get("title") or "")[:40])
 elif ACTION == "upload_file":
     # Upload a prebuilt, QA-passed video committed to the repo; metadata from upload_request.json.
     from googleapiclient.http import MediaFileUpload
