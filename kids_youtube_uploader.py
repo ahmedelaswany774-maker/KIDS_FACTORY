@@ -150,7 +150,10 @@ def main():
     if DRY_RUN:
         print("DRY_RUN: skipping upload"); return
     yt = youtube()
-    vid = upload(yt, f"{OUT}/story.mp4", title, d["description"] + "\n\n" + disclosure, tags)
+    desc_full = d["description"]
+    if "بالذكاء الاصطناعي" not in desc_full and "إفصاح" not in desc_full:
+        desc_full = desc_full + "\n\n" + disclosure  # disclosure stays last, never doubled
+    vid = upload(yt, f"{OUT}/story.mp4", title, desc_full, tags)
     url = f"https://www.youtube.com/watch?v={vid}"
     print("Uploaded:", url)
     if ksg.MODE == "edu" and not d.get("_override"):
@@ -165,7 +168,7 @@ def main():
         print("Thumbnail failed:", e)
     if MAKE_SHORT:
         sid = upload(yt, f"{OUT}/short.mp4", f"{title} #Shorts",
-                     f"{d['description']}\n\nالقصة كاملة: {url}\n#Shorts #قصص_أطفال\n\n" + disclosure, tags + ["Shorts"])
+                     f"{d['description']}\n\nالقصة كاملة: {url}\n#Shorts #قصص_أطفال\n\n" + ("" if "بالذكاء الاصطناعي" in d['description'] else disclosure), tags + ["Shorts"])
         print("Short:", f"https://www.youtube.com/shorts/{sid}")
 
 
