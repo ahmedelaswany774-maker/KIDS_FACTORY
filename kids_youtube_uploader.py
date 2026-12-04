@@ -77,6 +77,8 @@ def upload(yt, path, title, desc, tags):
 
 
 def main():
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule":  # no automatic build/upload without a quality PASS (2026-12-04 order)
+        print("scheduled run blocked: automatic publishing is disabled, use workflow_dispatch after a quality PASS"); return
     import kids_story_generator as _k
     manual = bool(os.getenv("FORCE_TOPIC", "").strip()) or os.path.exists("force_topic.txt") or os.path.exists("story_override.json")
     if not DRY_RUN and not manual and _k.uploaded_today() and os.getenv("FORCE_UPLOAD") != "1":
