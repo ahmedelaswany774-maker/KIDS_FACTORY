@@ -372,10 +372,13 @@ def parallax_clip(bg, fg, dur, out, size, idx, title=None, fps=24, caption=None)
                 if al < 1:
                     o2.putalpha(o2.split()[3].point(lambda v: int(v * al)))
                 frame.alpha_composite(o2, ((w - o2.width) // 2, int(h * 0.04)))
-            if cap is not None and t > 0.6:
+            if cap is not None and 0.6 < t < 3.0:  # scene card: first 3 seconds only (approved standard)
                 pc = min(1.0, (t - 0.6) / 0.3)
+                al2 = 1.0 if t < 2.4 else max(0.0, (3.0 - t) / 0.6)
                 sc2 = 0.7 * (0.85 + 0.15 * (1 - (1 - pc) ** 3))
                 c2 = cap.resize((max(1, int(cap.width * sc2)), max(1, int(cap.height * sc2))), Image.LANCZOS)
+                if al2 < 1:
+                    c2.putalpha(c2.split()[3].point(lambda v: int(v * al2)))
                 frame.alpha_composite(c2, ((w - c2.width) // 2, int(h * 0.97) - c2.height))
             ff.stdin.write(frame.convert("RGB").tobytes())
     finally:
