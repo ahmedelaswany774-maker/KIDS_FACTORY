@@ -133,10 +133,29 @@ elif ACTION == "upload_file":
     print("UPLOADED:", new_id, "https://www.youtube.com/watch?v=" + new_id)
     if req.get("thumbnail") and os.path.exists(req["thumbnail"]):
         try:
-            yt.thumbnails().set(videoId=new_id, media_body=MediaFileUpload(req["thumbnail"], mimetype="image/jpeg")).execute()
+            _mime = "image/png" if req["thumbnail"].lower().endswith(".png") else "image/jpeg"
+            yt.thumbnails().set(videoId=new_id, media_body=MediaFileUpload(req["thumbnail"], mimetype=_mime)).execute()
             print("Thumbnail set")
         except Exception as e:
             print("Thumbnail failed:", e)
+    cap = req.get("captions")
+    if cap and os.path.exists(cap):
+        try:
+            yt.captions().insert(part="snippet",
+                                 body={"snippet": {"videoId": new_id, "language": "ar", "name": "Arabic", "isDraft": False}},
+                                 media_body=MediaFileUpload(cap, mimetype="application/octet-stream")).execute()
+            print("Captions uploaded:", cap)
+        except Exception as e:
+            print("Captions failed:", e)
+    try:  # drop auto-generated tracks so only the manual Arabic subtitles remain
+        for it in yt.captions().list(part="id,snippet", videoId=new_id).execute().get("items", []):
+            kind = (it.get("snippet") or {}).get("trackKind")
+            print("TRACK", it["id"], kind, (it.get("snippet") or {}).get("language"))
+            if kind == "ASR":
+                yt.captions().delete(id=it["id"]).execute()
+                print("deleted ASR track", it["id"])
+    except Exception as e:
+        print("ASR cleanup failed:", e)
 else:
     cur = yt.videos().list(part="snippet,status", id=vid).execute()["items"][0]
     _priv = os.environ.get("PRIVACY", "public")
