@@ -116,6 +116,12 @@ elif ACTION == "ai_check_all":
         for it in res["items"]:
             st = it["status"]
             print("CHK", it["id"], "| privacy:", st.get("privacyStatus"), "| synthetic:", st.get("containsSyntheticMedia"), "|", (it["snippet"].get("title") or "")[:40])
+elif ACTION == "synthetic":
+    cur = yt.videos().list(part="status", id=vid).execute()["items"][0]
+    st = cur["status"]
+    st["containsSyntheticMedia"] = True
+    r = yt.videos().update(part="status", body={"id": vid, "status": st}).execute()
+    print("SYNTHETIC:", r["status"].get("containsSyntheticMedia"), "| privacy:", r["status"].get("privacyStatus"))
 elif ACTION == "upload_file":
     # Upload a prebuilt, QA-passed video committed to the repo; metadata from upload_request.json.
     from googleapiclient.http import MediaFileUpload
