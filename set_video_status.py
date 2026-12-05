@@ -116,6 +116,16 @@ elif ACTION == "ai_check_all":
         for it in res["items"]:
             st = it["status"]
             print("CHK", it["id"], "| privacy:", st.get("privacyStatus"), "| synthetic:", st.get("containsSyntheticMedia"), "|", (it["snippet"].get("title") or "")[:40])
+elif ACTION == "captions_off":
+    for it in yt.captions().list(part="id,snippet", videoId=vid).execute().get("items", []):
+        sn = it.get("snippet") or {}
+        if (sn.get("trackKind") or "").lower() == "asr":
+            yt.captions().delete(id=it["id"]).execute()
+            print("DELETED_ASR", it["id"])
+    for it in yt.captions().list(part="id,snippet", videoId=vid).execute().get("items", []):
+        sn = it.get("snippet") or {}
+        print("LEFT", it["id"], sn.get("trackKind"), sn.get("language"))
+    print("OFF_DONE")
 elif ACTION == "captions_check":
     for it in yt.captions().list(part="id,snippet", videoId=vid).execute().get("items", []):
         sn = it.get("snippet") or {}
