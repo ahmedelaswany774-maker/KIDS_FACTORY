@@ -116,6 +116,11 @@ elif ACTION == "ai_check_all":
         for it in res["items"]:
             st = it["status"]
             print("CHK", it["id"], "| privacy:", st.get("privacyStatus"), "| synthetic:", st.get("containsSyntheticMedia"), "|", (it["snippet"].get("title") or "")[:40])
+elif ACTION == "captions_check":
+    for it in yt.captions().list(part="id,snippet", videoId=vid).execute().get("items", []):
+        sn = it.get("snippet") or {}
+        print("CAP", it["id"], sn.get("trackKind"), sn.get("language"), sn.get("name"))
+    print("CAP_DONE")
 elif ACTION == "synthetic":
     cur = yt.videos().list(part="status", id=vid).execute()["items"][0]
     st = cur["status"]
